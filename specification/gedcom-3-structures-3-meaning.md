@@ -250,6 +250,7 @@ Some users use `ALIA` for uncertain connections, tentatively linking records pri
 other users create one `INDI` for each single-source view of an individual, linked together with `ALIA` and never merged into a single record;
 other uses of `ALIA` may also exist.
 Applications should avoid assuming a particular usage was intended without user confirmation.
+As of version 7.1, a `g7.1:ALIA-KIND` substructure can say which usage was intended.
 
 A future version of this specification may adjust the definition of `ALIA`.
 :::
@@ -344,6 +345,10 @@ See `CHANGE_DATE` for more details.
 #### `CHIL` (Child) `g7.1:CHIL`
 
 The child in a family, whether biological, adopted, foster, sealed, or other relationship.
+
+A `RESN` substructure restricts this link between the child and the family,
+without restricting the family or the child's own record.
+An application that removes a restricted `CHIL` should also remove the child's matching `FAMC`.
 
 #### `CHRA` (Christening, adult)  `g7.1:CHRA`
 
@@ -801,6 +806,10 @@ See `INDIVIDUAL_RECORD`.
 A [Latter-day Saint Ordinance](#latter-day-saint-ordinances).
 See also `LDS_INDIVIDUAL_ORDINANCE`.  Previously, GEDCOM versions 3.0 through 5.3 called this `WAC`; it was not part of 5.4 through 5.5.1.
 FamilySearch GEDCOM 7.0 reintroduced it with the name `INIL` for consistency with `BAPL`, `CONL`, and `ENDL`.
+
+#### `KIND` (Alias kind) `g7.1:ALIA-KIND`
+
+An enumerated value from set `g7.1:enumset-ALIA-KIND` indicating which of the known uses of `ALIA` the superstructure follows.
 
 #### `KIND` (Birth Kind) `g7.1:BIRT-KIND`
 
