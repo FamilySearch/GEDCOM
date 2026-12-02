@@ -259,9 +259,6 @@ A future version of this specification may adjust the definition of `ALIA`.
 Indicates that the user described by the superstructure
 is the same person as the individual described by the referenced `INDI`.
 
-For example, an application that identifies a "root" or "primary" individual for display or report purposes
-may use the `INDI` linked by the `HEAD`.`SUBM`'s `ALIA`.
-
 #### `ANCI` (Ancestor interest) `g7.1:ANCI`
 
 Indicates an interest in additional research for ancestors of this individual.
