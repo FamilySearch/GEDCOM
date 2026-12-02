@@ -18,6 +18,16 @@ Each set of enumeration values has its own URI.
 | `BORN_DEAD` | `g7.1:enum-BORN_DEAD` | Birth of a dead child; died before birth concluded (and possibly before it began), and was not thereafter revived. |
 | `BORN_LIVE` | `g7.1:enum-BORN_LIVE` | Child was alive after birth. This is often seen as the default meaning of `BIRT`, but in some cases it might be ambiguous and adding `KIND BORN_LIVE` could be beneficial. |
 
+### `g7.1:enumset-BURI-KIND`
+
+| Value   | URI               | Meaning |
+| :------ | :---------------- | :------ |
+| `GRAVE` | `g7.1:enum-GRAVE` | Buried under the ground |
+| `VAULT` | `g7.1:enum-VAULT` | Placed in a tomb or crypt |
+| `SEA`   | `g7.1:enum-SEA`   | Deposited in an ocean, lake, or other body of water |
+| `SKY`   | `g7.1:enum-SKY`   | Placed on a burial tree, mountain, or other open place to be excarnated |
+| `OTHER` | `g7:enum-OTHER`   | A value not listed here; the `BURI`'s `TYPE` should describe it |
+
 ### `g7.1:enumset-EVEN`
 
 An event-type tag name, but not the generic `EVEN` tag.
@@ -46,6 +56,17 @@ except for tags used with different URIs for `FAM` vs `INDI`:
 | `RESI` | `g7.1:enum-RESI` | A residence attribute; either `g7.1:INDI-RESI` or `g7.1:FAM-RESI` |
 | `FACT` | `g7.1:enum-FACT` | A generic attribute; either `g7.1:INDI-FACT` or `g7.1:FAM-FACT` |
 | `EVEN` | `g7.1:enum-EVEN` | A generic event; either `g7.1:INDI-EVEN` or `g7.1:FAM-EVEN` |
+
+
+### `g7.1:enumset-MARR-KIND`
+
+| Value        | URI                    | Meaning |
+| :----------- | :--------------------- | :------ |
+| `CIVIL`      | `g7.1:enum-CIVIL`      | A civil marriage event, creating a state of marriage via a civil ceremony or registration process |
+| `RELIGIOUS`  | `g7.1:enum-RELIGIOUS`  | A religious marriage event, creating a state of marriage via a religious ceremony or registration process |
+| `COMMON_LAW` | `g7.1:enum-COMMON_LAW` | Civil or religious recognition of a preexisting informal marriage |
+| `INFORMAL`   | `g7.1:enum-INFORMAL`   | An informal or de facto marriage, created by mutual agreement without civil or religious involvement |
+| `OTHER`      | `g7:enum-OTHER`        | A value not listed here; the `MARR`'s `TYPE` should describe it |
 
 
 ### `g7:enumset-MEDI`
