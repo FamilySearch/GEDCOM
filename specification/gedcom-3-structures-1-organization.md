@@ -738,6 +738,7 @@ n MARL [Y|<NULL>]                          {1:1}  g7.1:MARL
 |
 n MARR [Y|<NULL>]                          {1:1}  g7.1:MARR
   +1 TYPE <Text>                           {0:1}  g7:TYPE
+  +1 KIND <Enum>                           {0:M}  g7.1:MARR-KIND
   +1 <<FAMILY_EVENT_DETAIL>>               {0:1}
 |
 n MARS [Y|<NULL>]                          {1:1}  g7.1:MARS
@@ -910,6 +911,7 @@ n BLES [Y|<NULL>]                          {1:1}  g7.1:BLES
 |
 n BURI [Y|<NULL>]                          {1:1}  g7.1:BURI
   +1 TYPE <Text>                           {0:1}  g7:TYPE
+  +1 KIND <Enum>                           {0:M}  g7.1:BURI-KIND
   +1 <<INDIVIDUAL_EVENT_DETAIL>>           {0:1}
 |
 n CENS [Y|<NULL>]                          {1:1}  g7.1:INDI-CENS
