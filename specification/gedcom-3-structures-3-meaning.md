@@ -978,7 +978,7 @@ As of version 7.1, three media types are supported by this structure:
     - `sup` and `sub` elements for super- and sub-script.
     - `span` elements with a `lang` attribute, marking a passage in a language other than the note's own,
         such as `<span lang="nl">Roepnaam</span>` in an English note.
-        The `lang` attribute holds a language tag, as in `LANG`.
+        The `lang` attribute holds a language tag, as defined by [BCP 47](https://www.rfc-editor.org/info/bcp47).
     - The 3 XML entities that appear in text: `&amp;`, `&lt;` `&gt;`.
         Note that `&quote;` and `&apos;` are only needed in attributes.
         Other entities should be represented as their respective Unicode characters instead.
