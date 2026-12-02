@@ -254,6 +254,11 @@ Applications should avoid assuming a particular usage was intended without user 
 A future version of this specification may adjust the definition of `ALIA`.
 :::
 
+#### `ALIA` (Alias) `g7.1:SUBM-ALIA`
+
+Indicates that the user described by the superstructure
+is the same person as the individual described by the referenced `INDI`.
+
 #### `ANCI` (Ancestor interest) `g7.1:ANCI`
 
 Indicates an interest in additional research for ancestors of this individual.
