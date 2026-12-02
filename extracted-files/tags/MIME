@@ -26,6 +26,10 @@ specification:
         strike-through text (or corresponding display in other locales; see [HTML
         §4.5] for more).
       - `sup` and `sub` elements for super- and sub-script.
+      - `span` elements with a `lang` attribute, marking a passage in a language
+        other than the note's own, such as `<span lang="nl">Roepnaam</span>` in an
+        English note. The `lang` attribute holds a language tag, as defined by
+        [BCP 47].
       - The 3 XML entities that appear in text: `&amp;`, `&lt;` `&gt;`. Note that
         `&quote;` and `&apos;` are only needed in attributes. Other entities should
         be represented as their respective Unicode characters instead.

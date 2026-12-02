@@ -10,8 +10,7 @@ standard tag: 'ALIA'
 
 specification:
   - Alias
-  - |
-    Indicates that the user described by the superstructure is the same person as
+  - Indicates that the user described by the superstructure is the same person as
     the individual described by the referenced `INDI`.
 
 label: 'Alias'
