@@ -813,6 +813,7 @@ n EDUC <Text>                              {1:1}  g7.1:EDUC
 |
 n IDNO <Special>                           {1:1}  g7.1:IDNO
   +1 TYPE <Text>                           {1:1}  g7:TYPE
+  +1 KIND <Enum>                           {0:M}  g7.1:IDNO-KIND
   +1 <<INDIVIDUAL_EVENT_DETAIL>>           {0:1}
 |
 n NATI <Text>                              {1:1}  g7.1:NATI

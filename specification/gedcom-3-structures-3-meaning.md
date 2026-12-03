@@ -792,6 +792,10 @@ See `FAMILY_RECORD` for more details.
 An [Individual Attribute](#individual-attributes).
 See also `INDIVIDUAL_ATTRIBUTE_STRUCTURE`.
 
+The `PLAC` of an `IDNO` is the place whose authority issued the number,
+such as the state that issued a driver's license;
+its `DATE` may be a period from issue to expiry.
+
 #### `IMMI` (Immigration) `g7.1:IMMI`
 
 An [Individual Event](#individual-events).
@@ -806,6 +810,11 @@ See `INDIVIDUAL_RECORD`.
 A [Latter-day Saint Ordinance](#latter-day-saint-ordinances).
 See also `LDS_INDIVIDUAL_ORDINANCE`.  Previously, GEDCOM versions 3.0 through 5.3 called this `WAC`; it was not part of 5.4 through 5.5.1.
 FamilySearch GEDCOM 7.0 reintroduced it with the name `INIL` for consistency with `BAPL`, `CONL`, and `ENDL`.
+
+#### `KIND` (Identification number kind) `g7.1:IDNO-KIND`
+
+An enumerated value from set `g7.1:enumset-IDNO-KIND` indicating what kind of identification number the superstructure holds.
+The `IDNO`'s required `TYPE` still names the specific system, such as "United States Social Security number".
 
 #### `KIND` (Birth Kind) `g7.1:BIRT-KIND`
 
@@ -1468,6 +1477,10 @@ A name piece used as a non-indexing pre-part of a surname.
 
 An [Individual Attribute](#individual-attributes).
 See also `INDIVIDUAL_ATTRIBUTE_STRUCTURE`.
+
+:::deprecation
+As of version 7.1, an `IDNO` with `KIND SOCIAL_SECURITY` and a `PLAC` of the United States is preferred over `SSN`.
+:::
 
 #### `STAE` (State) `g7:STAE`
 

@@ -68,6 +68,19 @@ except for tags used with different URIs for `FAM` vs `INDI`:
 | `OTHER`     | `g7:enum-OTHER`     | A value not listed here; should have a `PHRASE` substructure |
 
 
+### `g7.1:enumset-IDNO-KIND`
+
+| Value             | URI                         | Meaning |
+| :---------------- | :-------------------------- | :------ |
+| `NATIONAL`        | `g7.1:enum-NATIONAL`        | A national identity or population register number |
+| `TAX`             | `g7.1:enum-TAX`             | A number used to identify a taxpayer |
+| `SOCIAL_SECURITY` | `g7.1:enum-SOCIAL_SECURITY` | A number in a social security, social insurance or pension system |
+| `PASSPORT`        | `g7.1:enum-PASSPORT`        | A passport number |
+| `DRIVING`         | `g7.1:enum-DRIVING`         | A driver's license number |
+| `MILITARY`        | `g7.1:enum-MILITARY`        | A military service number |
+| `OTHER`           | `g7:enum-OTHER`             | A value not listed here; the `IDNO`'s `TYPE` describes it |
+
+
 ### `g7.1:enumset-NOTE-KIND`
 
 | Value         | URI                  | Meaning                           |
