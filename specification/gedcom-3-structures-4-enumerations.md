@@ -11,6 +11,15 @@ Each set of enumeration values has its own URI.
 | `WIFE` | `g7:enum-ADOP-WIFE` | Adopted by the `WIFE` of the `FAM` pointed to by `FAMC` |
 | `BOTH` | `g7:enum-BOTH`      | Adopted by both `HUSB` and `WIFE` of the `FAM` pointed to by `FAMC` |
 
+### `g7.1:enumset-ALIA-KIND`
+
+| Value      | URI                  | Meaning |
+| :--------- | :------------------- | :------ |
+| `POSSIBLE` | `g7.1:enum-POSSIBLE` | The two records may describe the same individual; the connection is tentative and not yet confirmed |
+| `PERSONA`  | `g7.1:enum-PERSONA`  | The two records describe the same individual, each as seen in a different source, and are kept separate on purpose |
+| `SPLIT`    | `g7.1:enum-SPLIT`    | The two records describe the same individual, with that individual's information divided between them, for example so that some of it can be restricted with a record-level `RESN` |
+| `OTHER`    | `g7:enum-OTHER`      | A value not listed here; the `ALIA`'s `PHRASE` should describe it |
+
 ### `g7.1:enumset-BIRT-KIND`
 
 | Value       | URI | Meaning |
