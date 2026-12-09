@@ -146,7 +146,7 @@ The committee usually reviews corrections to the current release first, then add
 Each pull request should apply to the branch that matches the kind of change as described in [A Guide to Version Numbers](https://gedcom.io/specifications/FamilySearchGEDCOMv7.html#a-guide-to-version-numbers) and outlined here:
 
 - A pull request against `main` clarifies or corrects the text and makes no additions.
-- A pull request against `v7.1` may add, but every file that was valid stays valid. For example, it may add new structure types, allow current structures in new contexts, add enumerated values or calendars, or relax a cardinality such as `{0:1}` to `{0:M}`.
+- A pull request against `v7.1` may add, but every file that was valid stays valid. For example, it may add new structure types, allow current structures in new contexts, add enumerated values or calendars, or relax a cardinality such as `{0:1}` to `{0:M}` when doing so changes neither the structure's own nor its superstructure's meaning.
 - There is currently no branch for breaking changes. Propose one in an issue instead.
 
 For every pull request that changes the specification, the following guidelines apply:
