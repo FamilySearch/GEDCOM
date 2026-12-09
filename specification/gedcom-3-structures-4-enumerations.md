@@ -57,6 +57,16 @@ except for tags used with different URIs for `FAM` vs `INDI`:
 | `EVEN` | `g7.1:enum-EVEN` | A generic event; either `g7.1:INDI-EVEN` or `g7.1:FAM-EVEN` |
 
 
+### `g7.1:enumset-MARR-KIND`
+
+| Value        | URI                    | Meaning |
+| :----------- | :--------------------- | :------ |
+| `CIVIL`      | `g7.1:enum-CIVIL`      | A civil marriage event, creating a state of marriage via a civil ceremony or registration process |
+| `COMMON_LAW` | `g7.1:enum-COMMON_LAW` | Civil or religious recognition of a preexisting informal marriage |
+| `INFORMAL`   | `g7.1:enum-INFORMAL`   | An informal or de facto marriage, created by mutual agreement without civil or religious involvement |
+| `RELIGIOUS`  | `g7.1:enum-RELIGIOUS`  | A religious marriage event, creating a state of marriage via a religious ceremony or registration process |
+
+
 ### `g7:enumset-MEDI`
 
 | Value       | URI                 | Meaning                           |
