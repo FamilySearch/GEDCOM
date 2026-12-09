@@ -10,8 +10,13 @@ standard tag: 'CHIL'
 
 specification:
   - Child
-  - The child in a family, whether biological, adopted, foster, sealed, or other
+  - |
+    The child in a family, whether biological, adopted, foster, sealed, or other
     relationship.
+    
+    A `RESN` substructure restricts this link between the child and the family,
+    without restricting the family or the child's own record. An application that
+    removes a restricted `CHIL` should also remove the child's matching `FAMC`.
 
 label: 'Child'
 
@@ -20,6 +25,7 @@ payload: "@<https://gedcom.io/terms/v7.1/record-INDI>@"
 substructures:
   "https://gedcom.io/terms/v7.1/SOUR": "{0:M}"
   "https://gedcom.io/terms/v7/PHRASE": "{0:1}"
+  "https://gedcom.io/terms/v7/RESN": "{0:1}"
 
 superstructures:
   "https://gedcom.io/terms/v7.1/record-FAM": "{0:M}"
