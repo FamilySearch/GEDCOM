@@ -31,6 +31,7 @@ https://gedcom.io/terms/v7.1/ADOP	TYPE	https://gedcom.io/terms/v7/TYPE
 https://gedcom.io/terms/v7.1/ADOP	UID	https://gedcom.io/terms/v7/UID
 https://gedcom.io/terms/v7.1/ADOP	WWW	https://gedcom.io/terms/v7/WWW
 https://gedcom.io/terms/v7.1/ADOP-FAMC	ADOP	https://gedcom.io/terms/v7/FAMC-ADOP
+https://gedcom.io/terms/v7.1/ALIA	KIND	https://gedcom.io/terms/v7.1/ALIA-KIND
 https://gedcom.io/terms/v7.1/ALIA	PHRASE	https://gedcom.io/terms/v7/PHRASE
 https://gedcom.io/terms/v7.1/ANUL	ADDR	https://gedcom.io/terms/v7/ADDR
 https://gedcom.io/terms/v7.1/ANUL	AGNC	https://gedcom.io/terms/v7/AGNC
@@ -212,6 +213,7 @@ https://gedcom.io/terms/v7.1/CHAN	DATE	https://gedcom.io/terms/v7.1/DATE-exact
 https://gedcom.io/terms/v7.1/CHAN	NOTE	https://gedcom.io/terms/v7.1/NOTE
 https://gedcom.io/terms/v7.1/CHAN	SNOTE	https://gedcom.io/terms/v7.1/SNOTE
 https://gedcom.io/terms/v7.1/CHIL	PHRASE	https://gedcom.io/terms/v7/PHRASE
+https://gedcom.io/terms/v7.1/CHIL	RESN	https://gedcom.io/terms/v7/RESN
 https://gedcom.io/terms/v7.1/CHIL	SOUR	https://gedcom.io/terms/v7.1/SOUR
 https://gedcom.io/terms/v7.1/CHR	ADDR	https://gedcom.io/terms/v7/ADDR
 https://gedcom.io/terms/v7.1/CHR	AGE	https://gedcom.io/terms/v7/AGE

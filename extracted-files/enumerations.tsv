@@ -1,4 +1,5 @@
 structure	set
+https://gedcom.io/terms/v7.1/ALIA-KIND	https://gedcom.io/terms/v7.1/enumset-ALIA-KIND
 https://gedcom.io/terms/v7.1/BIRT-KIND	https://gedcom.io/terms/v7.1/enumset-BIRT-KIND
 https://gedcom.io/terms/v7.1/DATA-EVEN	https://gedcom.io/terms/v7.1/enumset-EVENATTR
 https://gedcom.io/terms/v7.1/NO	https://gedcom.io/terms/v7.1/enumset-EVEN

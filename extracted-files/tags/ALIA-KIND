@@ -1,0 +1,30 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: structure
+
+uri: https://gedcom.io/terms/v7.1/ALIA-KIND
+
+standard tag: 'KIND'
+
+specification:
+  - Alias kind
+  - An enumerated value from set `https://gedcom.io/terms/v7.1/enumset-ALIA-KIND`
+    indicating which of the known uses of `ALIA` the superstructure follows.
+
+label: 'Alias kind'
+
+payload: https://gedcom.io/terms/v7/type-Enum
+
+enumeration set: "https://gedcom.io/terms/v7.1/enumset-ALIA-KIND"
+
+substructures: {}
+
+superstructures:
+  "https://gedcom.io/terms/v7.1/ALIA": "{0:1}"
+
+prerelease: true
+
+contact: "https://gedcom.io/community/"
+...
