@@ -1,4 +1,8 @@
 set	value
+https://gedcom.io/terms/v7.1/enumset-ALIA-KIND	https://gedcom.io/terms/v7.1/enum-PERSONA
+https://gedcom.io/terms/v7.1/enumset-ALIA-KIND	https://gedcom.io/terms/v7.1/enum-POSSIBLE
+https://gedcom.io/terms/v7.1/enumset-ALIA-KIND	https://gedcom.io/terms/v7.1/enum-SPLIT
+https://gedcom.io/terms/v7.1/enumset-ALIA-KIND	https://gedcom.io/terms/v7/enum-OTHER
 https://gedcom.io/terms/v7.1/enumset-BIRT-KIND	https://gedcom.io/terms/v7.1/enum-BORN_DEAD
 https://gedcom.io/terms/v7.1/enumset-BIRT-KIND	https://gedcom.io/terms/v7.1/enum-BORN_LIVE
 https://gedcom.io/terms/v7.1/enumset-EVEN	https://gedcom.io/terms/v7.1/ADOP

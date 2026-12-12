@@ -31,7 +31,9 @@ specification:
     create one `INDI` for each single-source view of an individual, linked together
     with `ALIA` and never merged into a single record; other uses of `ALIA` may
     also exist. Applications should avoid assuming a particular usage was intended
-    without user confirmation.
+    without user confirmation. As of version 7.1, a
+    `https://gedcom.io/terms/v7.1/ALIA-KIND` substructure can say which usage was
+    intended.
     
     A future version of this specification may adjust the definition of `ALIA`.
     
@@ -42,6 +44,7 @@ label: 'Alias'
 payload: "@<https://gedcom.io/terms/v7.1/record-INDI>@"
 
 substructures:
+  "https://gedcom.io/terms/v7.1/ALIA-KIND": "{0:1}"
   "https://gedcom.io/terms/v7/PHRASE": "{0:1}"
 
 superstructures:

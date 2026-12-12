@@ -1,0 +1,21 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: enumeration
+
+uri: https://gedcom.io/terms/v7.1/enum-POSSIBLE
+
+standard tag: 'POSSIBLE'
+
+specification:
+  - The two records may describe the same individual; the connection is tentative
+    and not yet confirmed
+
+value of:
+  - "https://gedcom.io/terms/v7.1/enumset-ALIA-KIND"
+
+prerelease: true
+
+contact: "https://gedcom.io/community/"
+...

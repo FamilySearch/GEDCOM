@@ -2,6 +2,7 @@ structure	payload
 https://gedcom.io/terms/v7.1/ADOP	Y|<NULL>
 https://gedcom.io/terms/v7.1/ADOP-FAMC	@<https://gedcom.io/terms/v7.1/record-FAM>@
 https://gedcom.io/terms/v7.1/ALIA	@<https://gedcom.io/terms/v7.1/record-INDI>@
+https://gedcom.io/terms/v7.1/ALIA-KIND	https://gedcom.io/terms/v7/type-Enum
 https://gedcom.io/terms/v7.1/ANCI	@<https://gedcom.io/terms/v7.1/record-SUBM>@
 https://gedcom.io/terms/v7.1/ANUL	Y|<NULL>
 https://gedcom.io/terms/v7.1/ASSO	@<https://gedcom.io/terms/v7.1/record-INDI>@

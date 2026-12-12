@@ -1,0 +1,21 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: enumeration
+
+uri: https://gedcom.io/terms/v7.1/enum-PERSONA
+
+standard tag: 'PERSONA'
+
+specification:
+  - The two records describe the same individual, each as seen in a different
+    source, and are kept separate on purpose
+
+value of:
+  - "https://gedcom.io/terms/v7.1/enumset-ALIA-KIND"
+
+prerelease: true
+
+contact: "https://gedcom.io/community/"
+...
