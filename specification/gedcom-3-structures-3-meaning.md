@@ -819,7 +819,7 @@ An enumerated value from set `g7.1:enumset-MARR-KIND` indicating what kind of ma
 
 There is some conceptual overlap between `MARR`.`TYPE` and `MARR`.`KIND`:
 
-- `MARR`.`TYPE` is preferred for general-purpose human-readable information elaborating on the marraige type.
+- `MARR`.`TYPE` is preferred for general-purpose human-readable information elaborating on the marriage type.
 - `MARR`.`KIND` is preferred for information that informs some programmatic behaviors
     (such as creating a list of couples who might have church marriage records)
     or to support automated translation into multiple languages.
