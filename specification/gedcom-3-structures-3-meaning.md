@@ -827,6 +827,19 @@ There is some conceptual overlap between `BIRT`.`TYPE` and `BIRT`.`KIND`:
     (such as creating a list of persons who were ever alive)
     or to support automated translation into multiple languages.
 
+#### `KIND` (Marriage kind) `g7.1:MARR-KIND`
+
+An enumerated value from set `g7.1:enumset-MARR-KIND` indicating what kind of marriage the superstructure describes.
+
+There is some conceptual overlap between `MARR`.`TYPE` and `MARR`.`KIND`:
+
+- `MARR`.`TYPE` is preferred for general-purpose human-readable information elaborating on the marriage type.
+- `MARR`.`KIND` is preferred for information that informs some programmatic behaviors
+    (such as creating a list of couples who might have church marriage records)
+    or to support automated translation into multiple languages.
+
+A `MARR` may have more than one `KIND`, such as both `CIVIL` and `RELIGIOUS` for a single ceremony that was both.
+
 #### `KIND` (Type) `g7.1:NOTE-KIND`
 
 An enumerated value from set `g7.1:enumset-NOTE-KIND` indicating the type of the note.
