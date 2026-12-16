@@ -1,0 +1,20 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: enumeration
+
+uri: https://gedcom.io/terms/v7.1/enum-COMMON_LAW
+
+standard tag: 'COMMON_LAW'
+
+specification:
+  - Civil or religious recognition of a preexisting informal marriage
+
+value of:
+  - "https://gedcom.io/terms/v7.1/enumset-MARR-KIND"
+
+prerelease: true
+
+contact: "https://gedcom.io/community/"
+...
