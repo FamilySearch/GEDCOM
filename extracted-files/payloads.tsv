@@ -69,6 +69,7 @@ https://gedcom.io/terms/v7.1/MARB	Y|<NULL>
 https://gedcom.io/terms/v7.1/MARC	Y|<NULL>
 https://gedcom.io/terms/v7.1/MARL	Y|<NULL>
 https://gedcom.io/terms/v7.1/MARR	Y|<NULL>
+https://gedcom.io/terms/v7.1/MARR-KIND	https://gedcom.io/terms/v7/type-Enum
 https://gedcom.io/terms/v7.1/MARS	Y|<NULL>
 https://gedcom.io/terms/v7.1/NATI	http://www.w3.org/2001/XMLSchema#string
 https://gedcom.io/terms/v7.1/NATU	Y|<NULL>
