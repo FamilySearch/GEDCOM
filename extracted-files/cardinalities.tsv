@@ -894,6 +894,7 @@ https://gedcom.io/terms/v7.1/MARL	https://gedcom.io/terms/v7/WIFE	{0:1}
 https://gedcom.io/terms/v7.1/MARL	https://gedcom.io/terms/v7/WWW	{0:M}
 https://gedcom.io/terms/v7.1/MARR	https://gedcom.io/terms/v7.1/ASSO	{0:M}
 https://gedcom.io/terms/v7.1/MARR	https://gedcom.io/terms/v7.1/DATE	{0:1}
+https://gedcom.io/terms/v7.1/MARR	https://gedcom.io/terms/v7.1/MARR-KIND	{0:M}
 https://gedcom.io/terms/v7.1/MARR	https://gedcom.io/terms/v7.1/NOTE	{0:M}
 https://gedcom.io/terms/v7.1/MARR	https://gedcom.io/terms/v7.1/OBJE	{0:M}
 https://gedcom.io/terms/v7.1/MARR	https://gedcom.io/terms/v7.1/PLAC	{0:1}

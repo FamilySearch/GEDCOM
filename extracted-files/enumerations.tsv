@@ -2,6 +2,7 @@ structure	set
 https://gedcom.io/terms/v7.1/ALIA-KIND	https://gedcom.io/terms/v7.1/enumset-ALIA-KIND
 https://gedcom.io/terms/v7.1/BIRT-KIND	https://gedcom.io/terms/v7.1/enumset-BIRT-KIND
 https://gedcom.io/terms/v7.1/DATA-EVEN	https://gedcom.io/terms/v7.1/enumset-EVENATTR
+https://gedcom.io/terms/v7.1/MARR-KIND	https://gedcom.io/terms/v7.1/enumset-MARR-KIND
 https://gedcom.io/terms/v7.1/NO	https://gedcom.io/terms/v7.1/enumset-EVEN
 https://gedcom.io/terms/v7.1/NOTE-KIND	https://gedcom.io/terms/v7.1/enumset-NOTE-KIND
 https://gedcom.io/terms/v7.1/PEDI	https://gedcom.io/terms/v7/enumset-PEDI

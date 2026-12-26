@@ -1,0 +1,20 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: enumeration set
+
+uri: https://gedcom.io/terms/v7.1/enumset-MARR-KIND
+
+enumeration values:
+  - "https://gedcom.io/terms/v7.1/enum-CIVIL"
+  - "https://gedcom.io/terms/v7.1/enum-COMMON_LAW"
+  - "https://gedcom.io/terms/v7.1/enum-INFORMAL"
+  - "https://gedcom.io/terms/v7.1/enum-RELIGIOUS"
+
+standard: true
+
+prerelease: true
+
+contact: "https://gedcom.io/community/"
+...
